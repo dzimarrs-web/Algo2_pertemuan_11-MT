@@ -1,0 +1,11 @@
+Rata-rata nilai mahasiswa = 83.78
+
+Nilai Tertinggi
+NIM   : A038
+Nama  : Lina Marlina
+Nilai : 94.0
+
+Nilai Terendah
+NIM   : A018
+Nama  : Rian Maulana
+Nilai : 74.0
